@@ -3,8 +3,8 @@
    browser session uses its own storage key and only calls personal-session. */
 'use strict';
 
-const PERSONAL_SUPABASE_URL='https://fudujpxplvlrcwtdcaas.supabase.co';
-const PERSONAL_PUBLISHABLE_KEY='sb_publishable_cDLWnKhbvN-hPrwhbgBXcQ_dTgQApP0';
+const PERSONAL_SUPABASE_URL='https://pulbcpjwxliwnmkiyfhe.supabase.co';
+const PERSONAL_PUBLISHABLE_KEY='sb_publishable_ljmRZCY1QvS4G64eDgTuUQ_GfWXky0x';
 const app=document.getElementById('app');
 const toastElement=document.getElementById('toast');
 let authMode='signin';
